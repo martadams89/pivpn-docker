@@ -1,4 +1,4 @@
-FROM alpine:3.24 AS builder
+FROM alpine:3.25 AS builder
 RUN apk add git ca-certificates > /dev/null 2>/dev/null
 RUN git clone https://github.com/pivpn/pivpn.git /clone
 
