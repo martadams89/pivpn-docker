@@ -23,7 +23,7 @@ jobs:
 
       - name: Scan Dockerfile vulnerabilities using Checkov
         id: checkov
-        uses: bridgecrewio/checkov-action@094c149ca280ac4d3a19155f44f6bcd46ee14724 # master
+        uses: bridgecrewio/checkov-action@fdf85bc60e61da6ec67adebb33609976e3ad7c31 # master
         with:
           directory: .
           framework: dockerfile
